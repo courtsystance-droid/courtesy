@@ -173,10 +173,7 @@ export default function HeroSection({
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-end pt-6 border-t border-white/10">
           <div className="md:col-span-6">
             <p className="text-base md:text-lg text-silver/80 font-light leading-relaxed max-w-xl">
-              Ruang apresiasi otomotif virtual. Kami merawat estetika{" "}
-              <span className="text-white font-normal">fitment stance</span>,
-              presisi livery, dan sinematografi dalam satu kolektif yang santai
-              dan berkelas.
+              Kami melayani segala bentuk permintaan livery, fitment, dan sinematografi dalam satu kolektif yang santai dan berkelas
             </p>
           </div>
           <div className="md:col-span-6 flex flex-wrap md:justify-end gap-4">

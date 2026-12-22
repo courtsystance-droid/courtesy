@@ -516,7 +516,7 @@ export default function CourtsyStancePage() {
           <a href="#" className="group flex items-center gap-3">
             <span className="w-2 h-2 rounded-full bg-zinc-200 transition-transform duration-300 group-hover:scale-150" />
             <span className="font-serif text-2xl font-semibold tracking-widest text-silver transition-colors duration-300">
-              COURTESY
+            CON CORSTESIA
             </span>
           </a>
 
@@ -700,12 +700,13 @@ export default function CourtsyStancePage() {
             <div className="lg:col-span-5 reveal-up">
               <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-graphite border border-white/10 shadow-2xl">
                 <FallbackImage
-                  src="/hero-bg.jpeg"
+                  src="/about.jpeg"
                   fallbackSrc="https://placehold.co/800x1000/1D1D22/E2E4E9?text=COURTESY+ARCHIVE"
                   alt="Courtesy Aesthetic Automotive"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover grayscale contrast-[1.2] opacity-80"
+                  loading="eager"
+                  sizes="(max-width: 1000px) 40vw, 40vw"
+                  className="object-cover grayscale contrast-[1.2] opacity-50"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-silver">
@@ -713,7 +714,8 @@ export default function CourtsyStancePage() {
                     Filosofi Kami
                   </p>
                   <p className="font-serif text-2xl italic text-white">
-                    &quot;Rendah di aspal, tinggi dalam etika&quot;
+                    &quot; Sikap sopan adalah kunci mengemudi, stance adalah cara kami
+              berkreasi.&quot;
                   </p>
                 </div>
               </div>
@@ -724,11 +726,9 @@ export default function CourtsyStancePage() {
               style={{ transitionDelay: "0.15s" }}
             >
               <span className="text-xs uppercase tracking-widest-xl text-chrome font-semibold">
-                01 — Tentang Courtesy
               </span>
               <h2 className="font-serif font-bold tracking-tight text-4xl md:text-5xl text-white mt-3 mb-6 leading-tight">
-                Bukan sekadar tempat berkumpul, melainkan ruang kurasi karya di
-                CPM 2.
+                COURTESY STANCE MARKET
               </h2>
               <div className="space-y-4 text-muted font-light leading-relaxed text-base md:text-lg">
                 <p className="font-medium text-silver">
@@ -777,10 +777,9 @@ export default function CourtsyStancePage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
             <div>
               <span className="text-xs uppercase tracking-widest-xl text-chrome font-semibold">
-                02 — Private Showroom &amp; Marketplace
               </span>
               <h2 className="font-serif font-bold tracking-tight text-4xl md:text-5xl text-white mt-2">
-                Unit &amp; Akun Member CS
+                STOCK UNIT DAN AKUN
               </h2>
               <p className="text-muted text-sm md:text-base mt-2 max-w-xl font-light">
                 Koleksi mobil dan akun CPM 2 langsung dari member internal
@@ -1065,10 +1064,9 @@ export default function CourtsyStancePage() {
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mb-16 reveal-up">
             <span className="text-xs uppercase tracking-widest-xl text-chrome font-semibold">
-              03 — Creative Studio
             </span>
             <h2 className="font-serif font-bold tracking-tight text-4xl md:text-5xl text-white mt-3 leading-tight">
-              Estetika visual yang dikerjakan oleh kreator internal Courtesy.
+             VISUAL 
             </h2>
             <p className="text-muted font-light mt-4 text-sm md:text-base">
               Pilih langsung kreator sesuai gaya yang kamu inginkan untuk
@@ -1097,7 +1095,7 @@ export default function CourtsyStancePage() {
                 <div className="p-8 pb-5">
                   <div className="flex items-baseline justify-between gap-4 mb-3">
                     <h3 className="font-serif font-semibold text-3xl text-white">
-                      Custom Livery Commission
+                      Custom Livery 
                     </h3>
                     <span className="text-xs text-chrome font-medium shrink-0">
                       {LIVERY_CREATORS.length} Kreator
@@ -1288,8 +1286,7 @@ export default function CourtsyStancePage() {
               </span>
             </div>
             <p className="text-xs text-muted max-w-sm leading-relaxed">
-              Sikap sopan adalah kunci mengemudi, stance adalah cara kami
-              berkreasi.
+              Rendah di aspal , Tinggi di Etika
             </p>
           </div>
 
