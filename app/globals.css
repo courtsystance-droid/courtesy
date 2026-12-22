@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #0a0a0c;
+  --foreground: #e2e4e9;
+}
+
+@theme inline {
+  /* Warna dasar & tema Courtesy Stance */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-obsidian: #0a0a0c;
+  --color-charcoal: #141417;
+  --color-graphite: #1d1d22;
+  --color-silver: #e2e4e9;
+  --color-chrome: #a1a1aa;
+  --color-muted: #9ca3af;
+
+  /* Typography */
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: var(--font-heading), "Barlow", system-ui, sans-serif;
+
+  /* Custom letter spacing */
+  --tracking-widest-xl: 0.2em;
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+
+  /* Font tegas bergaya top-up khusus judul per-sub bagian & kartu */
+  h2,
+  h3 {
+    font-family: var(--font-heading), "Barlow", system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Animasi scroll reveal di page.tsx */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Efek zoom halus pada foto unit di showroom */
+.car-card-img {
+  transition: transform 0.6s ease;
+}
+
+.car-card:hover .car-card-img {
+  transform: scale(1.05);
+}
+
+/* Animasi mengambang halus untuk logo Hero */
+@keyframes emblemFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.emblem-float {
+  animation: emblemFloat 6s ease-in-out infinite;
+}
+
+/* Marquee tanpa putus (seamless loop) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Aksesibilitas: kurangi animasi jika pengaturan perangkat mengaktifkannya */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .car-card-img {
+    transition: none;
+  }
+
+  .emblem-float,
+  .animate-marquee {
+    animation: none;
+  }
+}
